@@ -12,10 +12,10 @@ for asset in (dist/'assets/official').glob('*.webp'):
     relative=asset.relative_to(dist).as_posix()
     html=html.replace(relative,'data:image/webp;base64,'+base64.b64encode(asset.read_bytes()).decode('ascii'))
 (ROOT/'INICIAR.html').write_text(html,encoding='utf-8')
-files=[ROOT/'README.md',ROOT/'INICIAR.html']
+files=[ROOT/'README.md',ROOT/'CREDITOS.md',ROOT/'package.json',ROOT/'INICIAR.html']
 for folder in ['docs','database','apresentacao']:
     files += [p for p in (ROOT/folder).rglob('*') if p.is_file() and '__pycache__' not in str(p)]
-files += [p for p in dist.rglob('*') if p.is_file()]+[ROOT/'prototipo/server.mjs',ROOT/'prototipo/core.test.cjs']
+files += [p for p in dist.rglob('*') if p.is_file()]+[ROOT/'prototipo/server.mjs',ROOT/'prototipo/core.test.cjs',ROOT/'prototipo/api.test.cjs']
 with zipfile.ZipFile(ROOT/'Encantos_da_Serra_Kit_Apresentacao.zip','w',zipfile.ZIP_DEFLATED) as z:
     for p in files:z.write(p,p.relative_to(ROOT))
 print('HTML único e kit de apresentação gerados.')
