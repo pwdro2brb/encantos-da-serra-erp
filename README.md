@@ -2,9 +2,9 @@
 
 Projeto acadêmico de Engenharia da Computação para demonstrar a organização do atendimento e dos pedidos da Encantos da Serra, com controle de estoque e contas a receber.
 
-**[Acessar a demonstração pública](https://encantos-da-serra-erp-demo.sureporcupine.chatgpt.site)**
+**[Acessar a demonstração pública](https://pwdro2brb.github.io/encantos-da-serra-erp/)**
 
-O link abre pelo navegador em outro computador, sem baixar o projeto e sem login. Os dados da operação são simulados e ficam somente no navegador de cada visitante. Não há sincronização entre computadores.
+O link abre pelo navegador em outro computador, sem baixar o projeto e sem login. A versão publicada é atualizada automaticamente a cada merge na `main`. Os dados da operação são simulados e ficam somente no navegador de cada visitante. Não há sincronização entre computadores.
 
 ![Prévia do protótipo](docs/PREVIA_OFICIAL.png)
 
@@ -32,7 +32,7 @@ Leia o [texto das funcionalidades propostas](docs/FUNCIONALIDADES_PROPOSTAS.md) 
 - O cabeçalho do portal Cliente B2B e do formulário público de pedidos exibe links de telefone, WhatsApp, e-mail e Instagram. Os dados são compartilhados com a aba **Sobre a empresa**.
 - A interface usa o logotipo do perfil da marca no Instagram, enquadrado proporcionalmente, e uma paleta de creme, marrom madeira e dourado. O verde identifica indicadores positivos.
 
-[Prévia privada desta interface](https://encantos-da-serra-paleta.wisewasp22.chatgpt.site). O acesso requer a conta autorizada do ChatGPT. Para executar as rotas da API, use o servidor local.
+Para executar as rotas da API e as exportações JSON/CSV, use o servidor local.
 
 ## Executar localmente
 
@@ -53,6 +53,16 @@ npm test
 
 Os testes cobrem conclusão idempotente, seleção por validade, bloqueio no limite de sete dias, estoque insuficiente sem baixa parcial, reservas de lote, aprovação de personalizado, vencimento, recebimentos parciais, atualização do catálogo, validade indeterminada, permissões por perfil, reposição sugerida, integridade do catálogo e as rotas da API local.
 
+## Publicação da demonstração
+
+O workflow `.github/workflows/publicar-demo.yml` roda `npm run check` e `npm test` em cada pull request. Quando há merge na `main`, ele repete as verificações e publica a pasta `prototipo/dist` no GitHub Pages, em https://pwdro2brb.github.io/encantos-da-serra-erp/.
+
+Para ativar, uma pessoa com acesso de administrador ao repositório escolhe uma única vez **Settings > Pages > Build and deployment > Source: GitHub Actions**. A publicação também pode ser disparada em **Actions > Publicar demonstração > Run workflow**.
+
+A versão publicada é estática: o Console da API e as exportações funcionam somente com o servidor local. O endereço anterior, no chatgpt.site, mostra a versão de 04/11/2026 e não é atualizado pelo repositório.
+
+## Banco de dados
+
 Para validar a proposta de banco e gerar novamente seu dicionário, use Python 3:
 
 ```bash
@@ -62,6 +72,7 @@ python database/validar_e_documentar.py
 ## Estrutura
 
 ```text
+.github/workflows/        Verificação e publicação no GitHub Pages
 prototipo/
   dist/                   Interface e imagens oficiais locais
   core.test.cjs           Testes das regras simuladas e do catálogo
