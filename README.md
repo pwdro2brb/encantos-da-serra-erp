@@ -10,23 +10,25 @@ O link abre pelo navegador em outro computador, sem baixar o projeto e sem login
 
 ## Funcionalidades demonstradas
 
-- Painel com pedidos em andamento, alertas e saldo a receber.
-- Catálogo com 13 produtos, fotos e preços consultados no site oficial em 03/11/2026.
-- Formulário que cria uma solicitação e preserva o canal de origem.
-- Quadro de pedidos com cinco etapas de atendimento.
+- Painel com pedidos em andamento, alertas e saldo a receber, com indicadores próprios de cada perfil.
+- Catálogo com os 69 produtos publicados no site oficial em 03/11/2026, com busca, filtro por categoria, ordenação e ficha de cada produto.
+- Formulário que cria uma solicitação e preserva o canal de origem, com links prontos para WhatsApp e Instagram.
+- Quadro de pedidos com cinco etapas de atendimento e linha do tempo no detalhe do pedido.
 - Visão de personalizados com aprovação de orçamento.
 - Cadastro e histórico de clientes B2C/B2B, incluindo recompra.
 - Estoque por lote, entradas, perdas e sugestão por vencimento.
 - Baixa de estoque na conclusão com proteção contra duplicação.
 - Contas a receber, vendas a prazo e recebimentos parciais.
-- Informações da empresa, fontes oficiais e modo de apresentação.
+- Perfis simulados (equipe interna, cliente B2B e produtor) com menus, dados e ações por papel.
+- Informações da empresa, produção citada no catálogo, fontes oficiais e modo de apresentação.
 
 Leia o [texto das funcionalidades propostas](docs/FUNCIONALIDADES_PROPOSTAS.md) para a explicação completa e os limites de cada módulo.
 
 ## Interface e navegação
 
-- O menu superior mostra os módulos disponíveis para o perfil ativo. Em telas menores, use o botão de menu no cabeçalho.
-- **Mais opções** reúne Matriz de Permissões, Apresentação executiva e Reiniciar simulação. O Console da API aparece nesse submenu para os perfis que têm acesso.
+- O menu superior mostra os módulos disponíveis para o perfil ativo. Em telas menores, use o botão de menu no cabeçalho. Todas as telas se ajustam à largura do celular.
+- **Mais opções** reúne Compartilhar formulário, Matriz de Permissões, Apresentação executiva, Tema escuro e Reiniciar simulação. O Console da API aparece nesse submenu para os perfis que têm acesso.
+- O botão de perfil, no cabeçalho, alterna entre os sete perfis simulados. Cada perfil executa apenas a sua etapa: o atendimento leva o pedido até a separação, o almoxarifado conclui a entrega e o financeiro registra recebimentos. O sino reúne os alertas do perfil.
 - O cabeçalho do portal Cliente B2B e do formulário público de pedidos exibe links de telefone, WhatsApp, e-mail e Instagram. Os dados são compartilhados com a aba **Sobre a empresa**.
 - A interface usa o logotipo do perfil da marca no Instagram, enquadrado proporcionalmente, e uma paleta de creme, marrom madeira e dourado. O verde identifica indicadores positivos.
 
@@ -49,7 +51,7 @@ npm run check
 npm test
 ```
 
-Os testes cobrem conclusão idempotente, seleção por validade, bloqueio no limite de sete dias, estoque insuficiente sem baixa parcial, aprovação de personalizado, vencimento, recebimentos parciais, atualização do catálogo e validade indeterminada.
+Os testes cobrem conclusão idempotente, seleção por validade, bloqueio no limite de sete dias, estoque insuficiente sem baixa parcial, reservas de lote, aprovação de personalizado, vencimento, recebimentos parciais, atualização do catálogo, validade indeterminada, permissões por perfil, reposição sugerida, integridade do catálogo e as rotas da API local.
 
 Para validar a proposta de banco e gerar novamente seu dicionário, use Python 3:
 
@@ -62,8 +64,9 @@ python database/validar_e_documentar.py
 ```text
 prototipo/
   dist/                   Interface e imagens oficiais locais
-  core.test.cjs           Testes das regras simuladas
-  server.mjs              Servidor HTTP para revisão local
+  core.test.cjs           Testes das regras simuladas e do catálogo
+  api.test.cjs            Testes das rotas da API local
+  server.mjs              Servidor HTTP e API para revisão local
 database/                 DDL SQLite e validador
 docs/                     Escopo, funcionalidades, fontes e diagramas
 apresentacao/             PowerPoint da entrega inicial
@@ -88,7 +91,7 @@ Com Python 3, execute:
 python empacotar.py
 ```
 
-O comando gera `INICIAR.html`, com os scripts e imagens incorporados, e o pacote `Encantos_da_Serra_Kit_Apresentacao.zip`. Esses arquivos gerados não são versionados.
+O comando gera `INICIAR.html`, com os scripts e as 13 fotos locais incorporados, e o pacote `Encantos_da_Serra_Kit_Apresentacao.zip`. Sem internet, os demais produtos aparecem com a inicial no lugar da foto. Esses arquivos gerados não são versionados.
 
 ## Limites
 

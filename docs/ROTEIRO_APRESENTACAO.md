@@ -2,7 +2,7 @@
 
 ## Preparação
 
-Abra o site e selecione **Reiniciar demonstração**. Use dados fictícios. A referência de validade e vencimento é 03/11/2026. O modo de apresentação fica no menu lateral e aceita as setas do teclado. O PowerPoint permite apresentar sem conexão com o site.
+Abra o site e, no menu superior, escolha **Mais opções > Reiniciar simulação**. O perfil volta para Administrador Geral. Use dados fictícios. A referência de validade e vencimento é 03/11/2026. O modo de apresentação fica em **Mais opções > Apresentação executiva** e aceita as setas do teclado. O PowerPoint e o arquivo `INICIAR.html` gerado por `empacotar.py` permitem apresentar sem conexão; sem internet, as fotos que não estão salvas no projeto aparecem com a inicial do produto.
 
 ## Sequência sugerida
 
@@ -18,8 +18,8 @@ Abra o site e selecione **Reiniciar demonstração**. Use dados fictícios. A re
 
 ## Demonstração guiada
 
-1. No painel, mostre 6 pedidos em andamento, R$ 480,00 a receber e o lote de queijo bloqueado. Esses números são exemplos, não indicadores reais da empresa.
-2. Abra o formulário. Use nome `Cliente Demonstração`, contato `EXEMPLO`, data desejada `06/11/2026`, um produto e pagamento Pix. Envie e abra o ticket pelo protocolo.
+1. No painel, mostre 6 pedidos em andamento, R$ 480,00 a receber e o lote de provolone bloqueado. O sino mostra os quatro alertas do perfil. Esses números são exemplos, não indicadores reais da empresa.
+2. Clique em **Compartilhar formulário** e explique que cada canal tem o seu link. Abra o link do WhatsApp. Use nome `Cliente Demonstração`, contato `EXEMPLO`, data desejada `06/11/2026`, um produto e pagamento Pix. Envie e abra o ticket pelo protocolo.
 3. No quadro, abra o pedido e avance as etapas. Mostre a sugestão de lote e embalagem. O protótipo conclui o pedido à vista com pagamento confirmado por hipótese de demonstração.
 4. Em Personalizados, abra `ES-1046`, de Clara. Mostre a descrição do kit e registre a aprovação de orçamento. Explique que a produção precisará conservar evidência e revisão do orçamento.
 5. Em Estoque, compare `QMC-1026` bloqueado com `QMC-1101` liberado. A regra é escolher a menor validade entre lotes liberados.
@@ -27,7 +27,8 @@ Abra o site e selecione **Reiniciar demonstração**. Use dados fictícios. A re
 7. Em Estoque, o lote `QMC-1101` passa de 26 para 22 unidades e `SAL-1029` de 17 para 15, caso nenhum outro pedido com esses produtos tenha sido concluído.
 8. Em Financeiro, a conta da Pousada aparece com saldo R$ 276,00. Registre R$ 100,00 e mostre o saldo de R$ 176,00. Os totais do painel também mudam.
 9. No histórico do Empório Raízes, mostre a recompra. Ela gera novo pedido sujeito a confirmação comercial.
-10. Encerre com os pontos a validar. Reinicie a demonstração antes de uma nova sessão.
+10. Opcional: clique no perfil, no cabeçalho, e escolha **Atendimento & Comercial**. Abra um pedido Pronto e mostre que a conclusão fica com Almoxarifado & Expedição. Depois escolha **Família Oliveira** (produtor fictício) para mostrar que nomes de clientes e valores ficam ocultos.
+11. Encerre com os pontos a validar. Reinicie a simulação antes de uma nova sessão.
 
 ## Perguntas para os responsáveis
 

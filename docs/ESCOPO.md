@@ -49,6 +49,7 @@ flowchart LR
 | Financeiro | Vendas a prazo, vencidas, pagamentos parciais e saldo | Conversa |
 | Produtores | Tela conceitual com capacidade ilustrativa | RF01 |
 | Apresentação | Modo de slides dentro do site e apresentação PowerPoint | Conversa |
+| Perfis | Menus, dados e ações por papel, com matriz de permissões e tela de acesso restrito | Proposta do projeto |
 
 ## Limites explícitos
 
@@ -66,11 +67,11 @@ O botão de recompra cria novo pedido com os preços atuais do catálogo e condi
 | Bloqueio online | Bloquear lote com validade em até 7 dias, incluindo o 7º dia | Confirmar fronteira e tratamento por canal |
 | Alertas | Atenção até 15 dias; bloqueio até 7 dias | Confirmar destinatários e frequência |
 | Momento da baixa | Conclusão representa entrega confirmada | Validar se operação prefere baixa na expedição |
-| Reserva | Não há reserva no recebimento da solicitação | Definir reserva, prazo de expiração e concorrência |
+| Reserva | Reserva provisória dos lotes ao enviar para separação, liberada no cancelamento | Definir prazo de expiração e concorrência |
 | Personalização | Aprovação registrada pela equipe no protótipo | Definir revisão, evidência, frete e cobrança extra |
 | Fiado | Data obrigatória, conta aberta e recebimento parcial | Definir aprovador, limite, parcelas e estornos |
 | B2B | Identificação do cliente e recompra demonstradas | Definir mínimos e faixas reais de preços |
-| Pesagem | Modelo prevê peso esperado e aferido | Aplicar tolerância absoluta de 5% do DER no recebimento |
+| Pesagem | Cadastro do lote confere peso esperado e aferido com tolerância de 5% | Definir justificativa obrigatória e aprovação da divergência |
 | Cancelamento | Permitido antes da conclusão | Implementar devoluções e estornos auditados após entrega |
 
 ## Evolução do DER
