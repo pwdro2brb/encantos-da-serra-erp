@@ -127,6 +127,16 @@ test('Suíte de testes de integração para as rotas da API no servidor Node.js'
       });
       assert.equal(createRes.status, 201);
       assert(createRes.json.id.startsWith('ES-'));
+      assert.equal(createRes.json.channel, 'WhatsApp');
+      assert.equal(createRes.json.status, 'novo');
+      assert.equal(createRes.json.items[0].price, 42.9);
+
+      const invalid = await request('/api/orders', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: { customerId: 'c1', items: [{ productId: 'produto-inexistente', qty: 1 }] }
+      });
+      assert.equal(invalid.status, 400);
 
       const listRes = await request('/api/orders');
       assert.equal(listRes.status, 200);

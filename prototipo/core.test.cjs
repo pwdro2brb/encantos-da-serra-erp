@@ -91,3 +91,69 @@ test('estoquista e atendente não têm acesso a dados financeiros do empório',(
   assert.equal(E.canAccessRoute('estoque','financeiro'),false);
   assert.equal(E.canAccessRoute('atendimento','financeiro'),false);
 });
+
+test('estado inicial mantém o saldo reservado dos lotes igual às reservas dos pedidos',()=>{
+  const s=E.seed();
+  const totals={};
+  for(const o of s.orders) for(const r of o.reservations||[]) totals[r.lotId]=(totals[r.lotId]||0)+r.qty;
+  for(const l of s.lots) assert.equal(l.reserved||0,totals[l.id]||0,'lote '+l.code);
+  assert.deepEqual(E.syncReservations(s).lots,s.lots);
+  // Estados salvos antes da correção (reservado zerado) são recalculados ao carregar
+  const old=E.clone(s);
+  old.lots.forEach(l=>{l.reserved=0;});
+  assert.deepEqual(E.syncReservations(old).lots.map(l=>l.reserved),s.lots.map(l=>l.reserved));
+});
+
+test('lote reservado por outro pedido não é alocado novamente',()=>{
+  const s=E.seed();
+  s.lots.find(l=>l.id==='l2').qty=8; // 8 unidades, todas reservadas por ES-1047 e ES-1043
+  assert.throws(()=>E.plan(s,s.orders.find(o=>o.id==='ES-1045')),/insuficiente/);
+  const done=E.complete(E.seed(),'ES-1045');
+  assert.equal(done.lots.find(l=>l.id==='l2').reserved,8);
+});
+
+test('ações operacionais respeitam a matriz de perfis',()=>{
+  const all=Object.keys(E.ACTIONS);
+  assert(all.every(a=>E.can('admin',a)));
+  assert(E.can('atendimento','pedido.avancar.novo')&&E.can('atendimento','pedido.avancar.analise')&&E.can('atendimento','pedido.aprovar'));
+  assert(!E.can('atendimento','pedido.concluir')&&!E.can('atendimento','financeiro.receber')&&!E.can('atendimento','estoque.perda'));
+  assert(E.can('estoque','pedido.avancar.separacao')&&E.can('estoque','pedido.concluir')&&E.can('estoque','estoque.entrada'));
+  assert(!E.can('estoque','pedido.aprovar')&&!E.can('estoque','financeiro.receber'));
+  assert.deepEqual(E.actionsForProfile('financeiro').map(a=>a.id),['financeiro.receber']);
+  assert.deepEqual(E.actionsForProfile('cliente_b2b').map(a=>a.id),['pedido.recompra']);
+  assert.deepEqual(E.actionsForProfile('produtor'),[]);
+  assert.deepEqual(E.actionsForProfile('compras'),[]);
+  assert.equal(E.advanceAction('novo'),'pedido.avancar.novo');
+  assert.equal(E.advanceAction('pronto'),'pedido.concluir');
+  assert.equal(E.can('perfil-inexistente','pedido.concluir'),true,'perfil desconhecido cai no administrador, como getProfile');
+});
+
+test('compras e operação não acessam contas a receber',()=>{
+  const s=E.seed();
+  for(const p of ['compras','estoque','atendimento','produtor']) assert.deepEqual(E.filterReceivablesForProfile(s,p),[]);
+  assert.equal(E.filterReceivablesForProfile(s,'financeiro').length,s.receivables.length);
+});
+
+test('reposição considera apenas produtos com lote na simulação',()=>{
+  const s=E.seed();
+  assert.deepEqual(E.lowStock(s).map(p=>p.id),['p4']);
+  s.lots.push({id:'x',productId:'p4',code:'GJB-X',qty:10,reserved:0,expiry:'2026-12-30',received:E.TODAY,cost:15});
+  assert.deepEqual(E.lowStock(s),[]);
+});
+
+test('catálogo oficial sem artefatos de importação e com produção citada',()=>{
+  const fs=require('node:fs'), path=require('node:path');
+  const O=require('./dist/official.js');
+  assert.equal(O.products.length,69);
+  for(const p of O.products){
+    assert(!p.name.includes('\\'),'barra invertida em '+p.id);
+    assert(!/^Compre online/i.test(p.description||''),'descrição de SEO em '+p.id);
+    if(!p.image.startsWith('https://')) assert(fs.existsSync(path.join(__dirname,'dist',p.image)),'foto local ausente: '+p.image);
+    if(p.perishable===false) assert.equal(p.noExpiry,true,'validade opcional em '+p.id);
+  }
+  for(const id of ['p1','p2','p3','p4','p5','p6','p7','p8','p9','p10','p11','p12','p13']) assert(O.products.find(p=>p.id===id).image.startsWith('assets/official/'));
+  const cited=new Set(O.producers.filter(p=>p.evidence!=='ficticio').flatMap(p=>p.productIds));
+  for(const p of O.products) if(p.producer!=='Não informado no site') assert(cited.has(p.id),'produção sem fonte em '+p.id);
+  assert.equal(O.producers.filter(p=>p.evidence==='ficticio').length,1);
+  for(const pr of O.producers) assert(pr.productIds.every(id=>O.products.some(p=>p.id===id)));
+});
