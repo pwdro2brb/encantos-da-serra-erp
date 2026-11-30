@@ -1,6 +1,6 @@
 (function(root){
   const data = {
-  "revision": "oficial-api-2026-11-03",
+  "revision": "oficial-api-2026-11-03.2",
   "checkedAt": "2026-11-03",
   "name": "Encantos da Serra",
   "subtitle": "Empório delivery",
@@ -81,21 +81,21 @@
       "price_formatted": "R$42,90",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/provolone-recheado-com-picanha-suina-defumada-400g/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-05-28-at-22-37-26-39772b78256302c38817169469880866-1024-1024.webp",
+      "image": "assets/official/p1.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-05-28-at-22-37-26-39772b78256302c38817169469880866-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-05-28-at-22-37-26-39772b78256302c38817169469880866-1024-1024.webp"
       ],
-      "presentation": "400g",
-      "description": "Provolone recheado com Picanha suína defumadaembalagem com aproximadamente 400g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "Aproximadamente 400 g",
+      "description": "Queijo provolone com recheio de picanha suína defumada.",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
       "color": "cream",
       "letter": "P",
       "minimum": 8,
-      "cost": 29.0,
+      "cost": 29,
       "costIsDemo": true
     },
     {
@@ -109,25 +109,25 @@
         "Queijos e Iguarias"
       ],
       "unit": "kg",
-      "price": 35.0,
+      "price": 35,
       "price_formatted": "R$35,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/goiabada-cascao-artesanal-serra-da-canastra-kg/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-23-53-34-254adcf46c9ab8d6fb17234902190335-1024-1024.webp",
+      "image": "assets/official/p2.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-23-53-34-254adcf46c9ab8d6fb17234902190335-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-23-53-34-254adcf46c9ab8d6fb17234902190335-1024-1024.webp"
       ],
-      "presentation": "1kg",
-      "description": "Goiabada Cascão artesanal Serra da Canastraembalagem 1kg",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "1 kg",
+      "description": "Goiabada cascão artesanal apresentada em embalagem de 1 kg.",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
       "color": "caramel",
       "letter": "G",
       "minimum": 12,
-      "cost": 18.0,
+      "cost": 18,
       "costIsDemo": true
     },
     {
@@ -141,18 +141,18 @@
         "Queijos e Iguarias"
       ],
       "unit": "garrafa",
-      "price": 49.0,
+      "price": 49,
       "price_formatted": "R$49,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/cachaca-vale-da-canastra-ouro-670ml/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-04-05-at-3-14-01-pm-2-7bdf3826da1259a22c17169455340150-1024-1024.webp",
+      "image": "assets/official/p3.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-04-05-at-3-14-01-pm-2-7bdf3826da1259a22c17169455340150-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-04-05-at-3-14-01-pm-2-7bdf3826da1259a22c17169455340150-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-06-28-at-18-35-10-1-0cef5209eef78ba83d17232466708406-1024-1024.webp"
       ],
-      "presentation": "670ML",
-      "description": "Cachaça Vale da Canastra Ouro - 670ml A cana da cachaça Vale da Canastra é cultivada nos solos férteis da região da Serra da Canastra, berço da nascente do ...",
+      "presentation": "670 ml",
+      "description": "Cachaça Ouro de Piumhi, na região da Canastra. A página informa 39% de teor alcoólico e validade indeterminada.",
       "producer": "Vale da Canastra",
       "perishable": false,
       "categorySource": "Loja Oficial Nuvemshop",
@@ -160,7 +160,7 @@
       "color": "olive",
       "letter": "C",
       "minimum": 8,
-      "cost": 38.0,
+      "cost": 38,
       "costIsDemo": true,
       "noExpiry": true,
       "alcohol": true
@@ -176,33 +176,33 @@
         "Biscoitos e Desidratados"
       ],
       "unit": "pote",
-      "price": 30.0,
+      "price": 30,
       "price_formatted": "R$30,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/biscoito-nata-artesanal-recheado-com-goiabada/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-06-28-at-18-35-08-fcb87c8709628e2c3a17232487023895-1024-1024.webp",
+      "image": "assets/official/p4.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-06-28-at-18-35-08-fcb87c8709628e2c3a17232487023895-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-06-28-at-18-35-08-fcb87c8709628e2c3a17232487023895-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-05-28-at-22-37-25-1-6995fde89f7005dc4e17169468584609-1024-1024.jpeg"
       ],
-      "presentation": "Unidade",
-      "description": "Biscoito Nata Artesanal recheado com goiabadaHarmonização: Esse biscoito é perfeito para comer acompanhado daquele cafézinho coado na hora! Irresistível em t...",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "Aproximadamente 400 g",
+      "description": "Biscoito de nata com recheio de goiabada, apresentado em pote. A produção indicada fica em Piumhi, MG.",
+      "producer": "Canastra Rosquinhas e Casadinhos · Piumhi, MG",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
       "color": "berry",
       "letter": "B",
       "minimum": 12,
-      "cost": 15.0,
+      "cost": 15,
       "costIsDemo": true
     },
     {
       "id": "p5",
       "apiId": 239773489,
       "slug": "kit-provolone-c-salame",
-      "name": "Kit Provolone C\\/ Salame",
+      "name": "Kit Provolone C/ Salame",
       "category": "Carnes e Defumados",
       "categories": [
         "Carnes e Defumados",
@@ -214,22 +214,23 @@
       "price_formatted": "R$44,90",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/kit-provolone-c-salame/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/provolombo-mineiro1-55d3cf8aac822ca9d915216283354688-1024-1024-c24433303e4249780817303352526420-1024-1024.webp",
+      "image": "assets/official/p5.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/provolombo-mineiro1-55d3cf8aac822ca9d915216283354688-1024-1024-c24433303e4249780817303352526420-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/provolombo-mineiro1-55d3cf8aac822ca9d915216283354688-1024-1024-c24433303e4249780817303352526420-1024-1024.webp"
       ],
-      "presentation": "650g",
-      "description": "Kit Provolombo C/ Salame (Peça) 650g Kit Provolone C/ Salamepeso aproximado de 600g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "Peso a confirmar",
+      "description": "Kit de provolone e salame. A descrição apresenta dois pesos diferentes, que precisam de confirmação.",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
       "color": "rose",
       "letter": "K",
       "minimum": 8,
-      "cost": 25.0,
-      "costIsDemo": true
+      "cost": 25,
+      "costIsDemo": true,
+      "sourceNote": "A descrição menciona 650 g em um trecho e aproximadamente 600 g em outro. Confirmar com a empresa."
     },
     {
       "id": "p6",
@@ -245,14 +246,14 @@
       "price_formatted": "R$19,90",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/mel-silvestre-organico-200ml/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-10-30-at-18-10-07-2d601dc74fb54a855117303353303629-1024-1024.webp",
+      "image": "assets/official/p6.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-10-30-at-18-10-07-2d601dc74fb54a855117303353303629-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-10-30-at-18-10-07-2d601dc74fb54a855117303353303629-1024-1024.webp"
       ],
-      "presentation": "200ML",
-      "description": "MEL SILVESTRE ORGÂNICO 200ML",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "200 ml",
+      "description": "Mel silvestre anunciado como orgânico no nome do produto.",
+      "producer": "Não informado no site",
       "perishable": false,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -273,18 +274,18 @@
         "Queijos e Iguarias"
       ],
       "unit": "un",
-      "price": 35.0,
+      "price": 35,
       "price_formatted": "R$35,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/requeijao-raspa-500g/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/1000065055-84f2574069b73f851117694682754180-1024-1024.webp",
+      "image": "assets/official/p7.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/1000065055-84f2574069b73f851117694682754180-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/1000065055-84f2574069b73f851117694682754180-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Requeijão raspa Artesanal Embalagem 500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Requeijão raspa artesanal em embalagem de 500 g.",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -304,19 +305,19 @@
         "Queijos e Iguarias"
       ],
       "unit": "un",
-      "price": 42.0,
+      "price": 42,
       "price_formatted": "R$42,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/queijo-sem-lactose-queijo-minas-padrao-sem-lactose-vimilk/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/queijo-queijo-zero-lactose-queijo-sem-lactose-queijo-minas-padrao-zero-lactose-vimilk-peso-500g-p-1627589650872-4e541a9212ac38265717303334505031-1024-1024.webp",
+      "image": "assets/official/p8.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/queijo-queijo-zero-lactose-queijo-sem-lactose-queijo-minas-padrao-zero-lactose-vimilk-peso-500g-p-1627589650872-4e541a9212ac38265717303334505031-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/queijo-queijo-zero-lactose-queijo-sem-lactose-queijo-minas-padrao-zero-lactose-vimilk-peso-500g-p-1627589650872-4e541a9212ac38265717303334505031-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/minas-padrao-zero-lactose-1-e772a68be54ce08c5617303334502987-1024-1024.webp"
       ],
-      "presentation": "Unidade",
-      "description": "QUEIJO SEM LACTOSE - QUEIJO MINAS PADRÃO SEM LACTOSE VIMILK",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "Peso a confirmar",
+      "description": "Queijo Minas Padrão Vimilk anunciado como sem lactose. Preço promocional observado na consulta.",
+      "producer": "Vimilk (marca citada no nome do produto)",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -325,14 +326,15 @@
       "minimum": 8,
       "cost": 27.3,
       "costIsDemo": true,
-      "previousPrice": 45.0,
-      "compare_at_price": 45.0,
+      "previousPrice": 45,
+      "compare_at_price": 45,
       "compare_at_price_formatted": "R$45,00",
       "has_discount": true,
       "discount_percentage": 6.7,
       "tags": [
         "Sem lactose"
-      ]
+      ],
+      "sourceNote": "A designação sem lactose vem do nome publicado. Consulte o rótulo e a empresa para composição e restrições alimentares."
     },
     {
       "id": "p9",
@@ -349,16 +351,16 @@
       "price_formatted": "R$39,90",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/kit-provoleto/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/78ef78fed7bef2365766ab2be9d9bd9a-1511d6e8cc43d93fdf17169453493778-1024-1024.webp",
+      "image": "assets/official/p9.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/78ef78fed7bef2365766ab2be9d9bd9a-1511d6e8cc43d93fdf17169453493778-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/78ef78fed7bef2365766ab2be9d9bd9a-1511d6e8cc43d93fdf17169453493778-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/16dfc2df8a-45ec7d0ebb30856c3017232517074660-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2023-09-08-at-11-32-00-1-4d2df6100eb331a0b817232517074447-1024-1024.webp"
       ],
-      "presentation": "Kit composto",
-      "description": "Composição do Kit Provoleto: Queijo Provolone Temperado Queijo Provolone Tipo Gouda Queijo Provolone Defumado Salame",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "Composição publicada",
+      "description": "Kit que reúne provolone temperado, tipo Gouda, defumado e salame.",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -380,18 +382,18 @@
         "Queijos e Iguarias"
       ],
       "unit": "un",
-      "price": 30.0,
+      "price": 30,
       "price_formatted": "R$30,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/chips-provolone-recheado-com-goiabada/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/queijo-provolone-desidratado-goiabada4-768x768-a9d6c03a4fc620509917169459834423-1024-1024.webp",
+      "image": "assets/official/p10.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/queijo-provolone-desidratado-goiabada4-768x768-a9d6c03a4fc620509917169459834423-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/queijo-provolone-desidratado-goiabada4-768x768-a9d6c03a4fc620509917169459834423-1024-1024.webp"
       ],
-      "presentation": "Unidade",
-      "description": "chips provolone recheado com goiabada",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "Peso não informado",
+      "description": "Chips de provolone com recheio de goiabada.",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -415,15 +417,15 @@
       "price_formatted": "R$39,90",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/provolone-quatro-queijos-napolitano/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-04-05-at-3-13-59-pm-1-2f50c677609ea2a54617169457220774-1024-1024.webp",
+      "image": "assets/official/p11.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-04-05-at-3-13-59-pm-1-2f50c677609ea2a54617169457220774-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-04-05-at-3-13-59-pm-1-2f50c677609ea2a54617169457220774-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-45-57-1-600f202f75b0b8e36817232543443173-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Provolone quatro queijos embalagem 500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Provolone quatro queijos, apresentado como Napolitano.",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -447,16 +449,16 @@
       "price_formatted": "R$39,90",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/mucarela-cabacinha-branca/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-04-05-at-3-13-58-pm-2-f9a41936825a370d2217169457767305-1024-1024.webp",
+      "image": "assets/official/p12.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-04-05-at-3-13-58-pm-2-f9a41936825a370d2217169457767305-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-04-05-at-3-13-58-pm-2-f9a41936825a370d2217169457767305-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-42-35-1-f64268bc63760132aa17232524258012-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-42-36-13bd771d32a8cec70917232524257808-1024-1024.webp"
       ],
-      "presentation": "Unidade",
-      "description": "Muçarela Cabacinha artesanal da Serra da Canastra",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "Peso não informado",
+      "description": "Muçarela cabacinha artesanal associada à Serra da Canastra na descrição.",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -476,19 +478,19 @@
         "Muçarela"
       ],
       "unit": "un",
-      "price": 39.0,
+      "price": 39,
       "price_formatted": "R$39,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/mucarela-branca-com-tomate-seco/",
       "verifiedAt": "2026-11-03",
-      "image": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/tranca-de-mussarela-com-tomate-seco-vila-caipira-serra-da-canastra-2-fb19bd6e54faa486ec17232550848936-1024-1024.webp",
+      "image": "assets/official/p13.webp",
       "imageSource": "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/tranca-de-mussarela-com-tomate-seco-vila-caipira-serra-da-canastra-2-fb19bd6e54faa486ec17232550848936-1024-1024.webp",
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/tranca-de-mussarela-com-tomate-seco-vila-caipira-serra-da-canastra-2-fb19bd6e54faa486ec17232550848936-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/tranca-de-mussarela-com-tomate-seco-vila-caipira-serra-da-canastra-2-273884aa31c05459e617232551528054-1024-1024.webp"
       ],
-      "presentation": "Unidade",
-      "description": "Produzido na região da Serra da Canastra Queijo Premium totalmente puro, não há misturas, somente leite e fermento lácteo. Peso Aproximado 500 gramas",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "Aproximadamente 500 g",
+      "description": "Muçarela com tomate seco. A descrição informa produção na região da Canastra e peso aproximado.",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -509,7 +511,7 @@
         "Biscoitos e Desidratados"
       ],
       "unit": "pote",
-      "price": 30.0,
+      "price": 30,
       "price_formatted": "R$30,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/biscoito-nata-artesanal-recheado-com-doce-de-leite/",
       "verifiedAt": "2026-11-03",
@@ -520,8 +522,8 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-06-28-at-18-35-07-1-c8eeb64c33319e02ca17232522225282-1024-1024.webp"
       ],
       "presentation": "Unidade",
-      "description": "Biscoito Nata Artesanal recheado com Doce de LeiteHarmonização: Esse biscoito é perfeito para comer acompanhado daquele cafézinho coado na hora! Irresistível...",
-      "producer": "Produtor parceiro Canastra",
+      "description": "Biscoito Nata Artesanal recheado com Doce de Leite\nHarmonização: Esse biscoito é perfeito para comer acompanhado daquele cafézinho coado na hora! Irresistível em todas as horas do dia.\nPeso: Pote com aproximadamente 400g.\nProdução: Canastra Rosquinhas e Casadinhos, Piumhi/MG, Região da Canastra.",
+      "producer": "Canastra Rosquinhas e Casadinhos · Piumhi, MG",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -541,7 +543,7 @@
         "Biscoitos e Desidratados"
       ],
       "unit": "pote",
-      "price": 30.0,
+      "price": 30,
       "price_formatted": "R$30,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/biscoito-nata-artesanal-recheado-meio-a-meio/",
       "verifiedAt": "2026-11-03",
@@ -552,8 +554,8 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-06-28-at-18-35-07-7259da8f28b074382017232494743367-1024-1024.webp"
       ],
       "presentation": "Unidade",
-      "description": "Biscoito Nata Artesanal recheado meio a meiometade doce de leite e metado goiabadaHarmonização: Esse biscoito é perfeito para comer acompanhado daquele caféz...",
-      "producer": "Produtor parceiro Canastra",
+      "description": "Biscoito Nata Artesanal recheado meio a meio\nmetade doce de leite e metado goiabada\nHarmonização: Esse biscoito é perfeito para comer acompanhado daquele cafézinho coado na hora! Irresistível em todas as horas do dia.\nPeso: Pote com aproximadamente 400g.\nProdução: Canastra Rosquinhas e Casadinhos, Piumhi/MG, Região da Canastra.",
+      "producer": "Canastra Rosquinhas e Casadinhos · Piumhi, MG",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -584,8 +586,8 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-45-47-e24d90e08fe10a673317232552912703-1024-1024.webp"
       ],
       "presentation": "Unidade",
-      "description": "Cachaça com Banana artesanalgarrafa 600mlpor encomenda",
-      "producer": "Produtor parceiro Canastra",
+      "description": "Cachaça com Banana artesanal\ngarrafa 600ml\npor encomenda",
+      "producer": "Não informado no site",
       "perishable": false,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -607,7 +609,7 @@
         "Bebidas"
       ],
       "unit": "garrafa",
-      "price": 65.0,
+      "price": 65,
       "price_formatted": "R$65,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/cachaca-encantos-da-serra-caveira/",
       "verifiedAt": "2026-11-03",
@@ -618,9 +620,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/d_nq_np_2x_713125-mlb71863706267_092023-f-2a7dd92215dc14545217232477748823-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/d_nq_np_2x_962388-mlb71863586767_092023-f-df7b298b76609e6b2f17232477755048-1024-1024.webp"
       ],
-      "presentation": "650ml",
-      "description": "Cachaça de caveira artesanal ouroembalagem com 650ml",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "650 ml",
+      "description": "Cachaça de caveira artesanal ouro\nembalagem com 650ml",
+      "producer": "Não informado no site",
       "perishable": false,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -643,7 +645,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "garrafa",
-      "price": 40.0,
+      "price": 40,
       "price_formatted": "R$40,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/cachaca-mineira-engenho-da-canastra/",
       "verifiedAt": "2026-11-03",
@@ -652,16 +654,16 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/d_nq_np_2x_627374-mlb29512351568_022019-f-fd733a658833f4bc2c17245385707166-1024-1024.webp"
       ],
-      "presentation": "700 ML",
-      "description": "Cachaça Mineira do Vale da Canastra Engenho da Canastra Na garrafa de vidro de 700 ML DISPONÍVEL NA CACHAÇA BRANCA Produzida em: São Roque de Minas Teor al...",
-      "producer": "Vale da Canastra",
+      "presentation": "700 ml",
+      "description": "Cachaça Mineira do Vale da Canastra Engenho da Canastra\n\nNa garrafa de vidro de 700 ML\n\nDISPONÍVEL NA CACHAÇA BRANCA\n\nProduzida em: São Roque de Minas\n\nTeor alcoólico: 40 %\n\nVolume: 700 ML\n\nValidade: indeterminada",
+      "producer": "Engenho da Canastra · São Roque de Minas, MG",
       "perishable": false,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
       "color": "olive",
       "letter": "C",
       "minimum": 12,
-      "cost": 26.0,
+      "cost": 26,
       "costIsDemo": true,
       "noExpiry": true,
       "alcohol": true
@@ -686,8 +688,8 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/110211564337495ecead813cb430-68767462-1590603137_l-4c26cc50d636181fb917303375237439-1024-1024.webp"
       ],
-      "presentation": "750ml",
-      "description": "A cachaça Vale da Canastra e a mais vendida da região da Serra da Canastra, como o próprio nome diz, é feita a partir de canas rigorosamente selecionadas. Li...",
+      "presentation": "750 ml",
+      "description": "A cachaça Vale da Canastra e a mais vendida da região da Serra da Canastra, como o próprio nome diz, é feita a partir de canas rigorosamente selecionadas. Linha Premium, envelhecida em tonéis de madeira de amendoim, a cachaça Vale da Canastra tem o sabor refinado, qualidade e paladar diferenciado. Volume 750ml.\n\nSe nessa casa tem goteira, pinga nimim! Falando em cachaça, você com certeza lembra de Minas Gerais. Após rigorosa consulta aos melhores alambiques mineiros o Kanto de Minas traz uma seleção exclusiva com as melhores cachaças mineiras. É o Kanto seguindo no garimpo das melhores iguarias das Minas Gerais para você.\n\nSomos artesanais, mineiros e simples.\n\nUm pedacinho de Minas Gerais na palma de sua mão.\n\nDeguste com prazer.",
       "producer": "Vale da Canastra",
       "perishable": false,
       "categorySource": "Loja Oficial Nuvemshop",
@@ -720,8 +722,8 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/11029938768115eceb3dcba3335-74742970-1590604764_l-f64590ee2efa24a79117303373847475-1024-1024.webp"
       ],
-      "presentation": "750ml",
-      "description": "A cachaça Vale da Canastra e a mais vendida da região da Serra da Canastra, como o próprio nome diz, é feita a partir de canas rigorosamente selecionadas. Li...",
+      "presentation": "750 ml",
+      "description": "A cachaça Vale da Canastra e a mais vendida da região da Serra da Canastra, como o próprio nome diz, é feita a partir de canas rigorosamente selecionadas. Linha Premium, envelhecida em tonéis de madeira de amendoim, a cachaça Vale da Canastra tem o sabor refinado, qualidade e paladar diferenciado. Volume 750ml.\n\nSe nessa casa tem goteira, pinga nimim! Falando em cachaça, você com certeza lembra de Minas Gerais. Após rigorosa consulta aos melhores alambiques mineiros o Kanto de Minas traz uma seleção exclusiva com as melhores cachaças mineiras. É o Kanto seguindo no garimpo das melhores iguarias das Minas Gerais para você.\n\nSomos artesanais, mineiros e simples.\n\nUm pedacinho de Minas Gerais na palma de sua mão.\n\nDeguste com prazer.",
       "producer": "Vale da Canastra",
       "perishable": false,
       "categorySource": "Loja Oficial Nuvemshop",
@@ -745,7 +747,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "garrafa",
-      "price": 49.0,
+      "price": 49,
       "price_formatted": "R$49,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/cachaca-vale-da-canastra-prata-670ml/",
       "verifiedAt": "2026-11-03",
@@ -754,8 +756,8 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2023-09-21-at-23-16-00-d176290f8daaf0c48717169456012041-1024-1024.webp"
       ],
-      "presentation": "670ML",
-      "description": "Cachaça Vale da Canastra Prata - 670ml A cana da cachaça Vale da Canastra é cultivada nos solos férteis da região da Serra da Canastra, berço da nascente do...",
+      "presentation": "670 ml",
+      "description": "Cachaça Vale da Canastra Prata - 670ml A cana da cachaça Vale da Canastra é cultivada nos solos férteis da região da Serra da Canastra, berço da nascente do…",
       "producer": "Vale da Canastra",
       "perishable": false,
       "categorySource": "Loja Oficial Nuvemshop",
@@ -788,9 +790,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-23-43-53-5def0f2adc6ad8d88317232579796185-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-23-43-41-9e8458bc6a4223583f17232579797166-1024-1024.webp"
       ],
-      "presentation": "900g",
-      "description": "Carne na Lata artesanalCada lata Contém 900g. Sendo cerca de 600g de carne e 300g de banha suína.Neste processo a carne é frita lentamente em sua própria gor...",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "900 g",
+      "description": "Carne na Lata artesanal\nCada lata Contém 900g. Sendo cerca de 600g de carne e 300g de banha suína.\n\nNeste processo a carne é frita lentamente em sua própria gordura e em seguida armazenada em uma lata, vem daí a origem do seu nome, onde é coberta pela própria gordura, retirando assim grande parte da água e umidade do preparo.\n\nRecomendações:\n- Aqueça a carne no micro-ondas, air fryer, ou em uma panela juntamente com a banha.\n- Na embalagem mantenha a carne coberta pela gordura.\n- Armazenar em temperatura ambiente longe de umidade.\n- Não introduzir talher úmido para retirar o alimento.\n- Após o consumo da carne poderá utilizar a banha normalmente substituindo pelo óleo de soja.\n\nExperimente esta novidade fabricada na Serra da Canastra!",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -810,7 +812,7 @@
         "Doces"
       ],
       "unit": "pote",
-      "price": 25.0,
+      "price": 25,
       "price_formatted": "R$25,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/doce-de-leite-na-palha-artesanal/",
       "verifiedAt": "2026-11-03",
@@ -824,7 +826,7 @@
       ],
       "presentation": "Unidade",
       "description": "Doce de leite na palha. Feito com leite puro, ponto de brigadeiro, casquinha por fora e mole por dentro.",
-      "producer": "Produtor parceiro Canastra",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -844,7 +846,7 @@
         "Geléias e Molhos"
       ],
       "unit": "un",
-      "price": 20.0,
+      "price": 20,
       "price_formatted": "R$20,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/geleia-de-pimenta-com-pequi/",
       "verifiedAt": "2026-11-03",
@@ -853,16 +855,16 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-23-36-04-745eb0052cd3f247c617232573837483-1024-1024.webp"
       ],
-      "presentation": "260g",
+      "presentation": "260 g",
       "description": "Geleia de Pimenta com Pequi 260g",
-      "producer": "Produtor parceiro Canastra",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
       "color": "berry",
       "letter": "G",
       "minimum": 12,
-      "cost": 13.0,
+      "cost": 13,
       "costIsDemo": true
     },
     {
@@ -875,7 +877,7 @@
         "Geléias e Molhos"
       ],
       "unit": "un",
-      "price": 20.0,
+      "price": 20,
       "price_formatted": "R$20,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/geleia-de-pimenta-extra-forte/",
       "verifiedAt": "2026-11-03",
@@ -884,16 +886,16 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-23-37-00-668e0190b91ed9449f17232574578143-1024-1024.webp"
       ],
-      "presentation": "260g",
+      "presentation": "260 g",
       "description": "Geleia de Pimenta Extra Forte 260g",
-      "producer": "Produtor parceiro Canastra",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
       "color": "rose",
       "letter": "G",
       "minimum": 12,
-      "cost": 13.0,
+      "cost": 13,
       "costIsDemo": true
     },
     {
@@ -907,7 +909,7 @@
         "Carnes e Defumados"
       ],
       "unit": "un",
-      "price": 20.0,
+      "price": 20,
       "price_formatted": "R$20,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/geleia-uai-abacaxi-defumado-peso-260g/",
       "verifiedAt": "2026-11-03",
@@ -916,16 +918,16 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-23-28-59-2fb41a1f53bc8de0b817232569653229-1024-1024.webp"
       ],
-      "presentation": "260G",
-      "description": "Geleia Uai Abacaxi Defumado Peso: 260G",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "260 g",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
       "color": "cream",
       "letter": "G",
       "minimum": 12,
-      "cost": 13.0,
+      "cost": 13,
       "costIsDemo": true
     },
     {
@@ -939,7 +941,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "un",
-      "price": 23.0,
+      "price": 23,
       "price_formatted": "R$23,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/goiabada-cascao-artesanal-serra-da-canastra/",
       "verifiedAt": "2026-11-03",
@@ -949,9 +951,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-23-53-34-cd65ab0547293d940f17232584704778-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-23-53-34-83039de94447888bb617232584775538-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Goiabada Cascão artesanal Serra da Canastraembalagem 500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Goiabada Cascão artesanal Serra da Canastra\nembalagem 500g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -982,9 +984,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/queijo-parmesao-kit-parmesao-2-b6d8e5eb1b5e7a7c2917169463639169-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/kit-com-4-e1d02fa3e0b5c3fde617232520040480-1024-1024.webp"
       ],
-      "presentation": "500g",
+      "presentation": "500 g",
       "description": "Kit 4 Parmesão 500g!",
-      "producer": "Produtor parceiro Canastra",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1016,8 +1018,8 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/fca29cfd947360e53e532776eec8632c-8692a67be11183334b17245380344087-1024-1024.webp"
       ],
       "presentation": "Unidade",
-      "description": "Maturador Queijo MDF Delícia Mineira",
-      "producer": "Produtor parceiro Canastra",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1037,7 +1039,7 @@
         "Geléias e Molhos"
       ],
       "unit": "pote",
-      "price": 20.0,
+      "price": 20,
       "price_formatted": "R$20,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/molho-agridoce-de-pimenta-com-alho-caramelizado-frasco-260g/",
       "verifiedAt": "2026-11-03",
@@ -1046,16 +1048,16 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-23-25-37-1819cdf8d4ff9ff86f17232567950079-1024-1024.webp"
       ],
-      "presentation": "260g",
-      "description": "Molho Agridoce de Pimenta com Alho Caramelizado - Frasco 260g Nosso Molho de Pimenta com alho Caramelizado é uma explosão de sabores deliciosos que irão dar ...",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "260 g",
+      "description": "Molho Agridoce de Pimenta com Alho Caramelizado - Frasco 260g\n\nNosso Molho de Pimenta com alho Caramelizado é uma explosão de sabores deliciosos que irão dar um toque especial em suas refeições. Combinando o sabor forte da pimenta com o doce do alho caramelizado, este molho é perfeito para ser usado em carnes vermelhas e brancas, churrascos, hamburgueres e muito mais.\n\nO molho é feito com ingredientes cuidadosamente selecionados e com a melhor qualidade, garantindo que você tenha uma experiência gastronômica única. Com uma textura suave e um sabor inconfundível, este molho será o destaque de qualquer prato.\n\nExperimente o nosso Molho de Pimenta com alho Caramelizado e surpreenda-se com a sua capacidade de transformar refeições comuns em algo extraordinário. Ideal para quem gosta de sabores intensos e não tem medo de experimentar novos aromas e sabores. Compre agora e torne suas refeições ainda mais especiais!",
+      "producer": "Não informado no site",
       "perishable": false,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
       "color": "rose",
       "letter": "M",
       "minimum": 12,
-      "cost": 13.0,
+      "cost": 13,
       "costIsDemo": true,
       "noExpiry": true
     },
@@ -1069,7 +1071,7 @@
         "Geléias e Molhos"
       ],
       "unit": "pote",
-      "price": 20.0,
+      "price": 20,
       "price_formatted": "R$20,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/molho-de-pimenta-defumada-agridoce/",
       "verifiedAt": "2026-11-03",
@@ -1078,16 +1080,16 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-23-30-12-7405350d734e8a836f17232570302386-1024-1024.webp"
       ],
-      "presentation": "260g",
+      "presentation": "260 g",
       "description": "Molho de Pimenta Defumada Agridoce 260g",
-      "producer": "Produtor parceiro Canastra",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
       "color": "cream",
       "letter": "M",
       "minimum": 12,
-      "cost": 13.0,
+      "cost": 13,
       "costIsDemo": true
     },
     {
@@ -1111,8 +1113,8 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/dsc0331-da3179a093862fc91a17232525642538-1024-1024.webp"
       ],
       "presentation": "Unidade",
-      "description": "Muçarela nozinho é simplesmente irresistível, derrete na boca e vai conquistar o seu paladar com sua textura macia e sabor suave. Perfeito para qualquer ocas...",
-      "producer": "Produtor parceiro Canastra",
+      "description": "Muçarela nozinho é simplesmente irresistível, derrete na boca e vai conquistar o seu paladar com sua textura macia e sabor suave. Perfeito para qualquer ocasião, seja para um lanche rápido, acompanhando aquele vinho especial ou até mesmo em receitas mais elaboradas. Surpreenda-se com a qualidade e o sabor único deste queijo produzido com ingredientes selecionados e cuidados especiais",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1132,7 +1134,7 @@
         "Muçarela"
       ],
       "unit": "un",
-      "price": 35.0,
+      "price": 35,
       "price_formatted": "R$35,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/mucarela-palito-branca/",
       "verifiedAt": "2026-11-03",
@@ -1141,9 +1143,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-04-05-at-3-13-58-pm-98bc74e2d0d53798c217169456538088-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Muçarela Palito branca, embalagem 500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Muçarela Palito branca,\nembalagem 500g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1174,8 +1176,8 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/dsc0337-9288ffb797228f359a17232527580213-1024-1024.webp"
       ],
       "presentation": "Unidade",
-      "description": "Muçarela Palito Temperada,",
-      "producer": "Produtor parceiro Canastra",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1204,9 +1206,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-05-28-at-22-37-24-1-8331c13f7116ec455e17169467003599-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Muçarela Trancinha Brancaembalagem 500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Muçarela Trancinha Branca\nembalagem 500g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1235,9 +1237,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-10-02-at-16-49-54-57a4581acfa73ea41a17303345632303-1024-1024.webp"
       ],
-      "presentation": "400G",
-      "description": "PALITO DE QUEIJO CANASTRA EMBALAGEM COM 400G EM MÉDIA.OPÇÃO DE NOZINHO E PALITO DE QUEIJO CANASTRA",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "400 g",
+      "description": "PALITO DE QUEIJO CANASTRA\n\nEMBALAGEM COM 400G EM MÉDIA.\nOPÇÃO DE NOZINHO E PALITO DE QUEIJO CANASTRA",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1267,9 +1269,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-10-at-00-13-30-7319c606ffce43af2917232596795808-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-10-at-00-13-20-ff8975ef8d34001c4017232596797640-1024-1024.webp"
       ],
-      "presentation": "400g",
-      "description": "Parmesão artesanal Capa Preta Serra da Canastra 400g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "400 g",
+      "description": "Parmesão artesanal Capa Preta Serra da Canastra\n\n400g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1299,8 +1301,8 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-42-31-6fd649eb10e681f7c117232556801115-1024-1024.webp"
       ],
       "presentation": "Unidade",
-      "description": "Parmesão com requeijão artesanal da Serra da CanastraNOVIDADE.",
-      "producer": "Produtor parceiro Canastra",
+      "description": "Parmesão com requeijão artesanal da Serra da Canastra\nNOVIDADE.",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1330,9 +1332,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-04-05-at-3-13-59-pm-c95d6e5ce7f75be9a017169460362931-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-22-57-14-53df82d0391dd158ef17232550485387-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Picanha Suína Defumada artesanalembalagem aproximada 500g produto pronto para consumo.",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Picanha Suína Defumada artesanal\nembalagem aproximada 500g\n\nproduto pronto para consumo.",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1352,7 +1354,7 @@
         "Biscoitos e Desidratados"
       ],
       "unit": "un",
-      "price": 19.0,
+      "price": 19,
       "price_formatted": "R$19,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/pipoca-com-leite-ninho-120g/",
       "verifiedAt": "2026-11-03",
@@ -1363,9 +1365,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-24-at-19-36-56-9257baa8f34bb0df5117245391635311-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-24-at-19-37-11-31795d86d0f9432fc517245391642401-1024-1024.webp"
       ],
-      "presentation": "120g",
-      "description": "Pipoca com Leite Ninho 120g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "120 g",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1385,7 +1387,7 @@
         "Biscoitos e Desidratados"
       ],
       "unit": "un",
-      "price": 19.0,
+      "price": 19,
       "price_formatted": "R$19,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/pipoca-com-ovolmatine-120g/",
       "verifiedAt": "2026-11-03",
@@ -1394,9 +1396,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/418462136_17935071641794841_6370315560681581623_n-b2dd779ea5cba2b08b17245393716806-1024-1024.webp"
       ],
-      "presentation": "120g",
+      "presentation": "120 g",
       "description": "Pipoca com Leite Ninho 120g",
-      "producer": "Produtor parceiro Canastra",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1427,9 +1429,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/dsc0202-2b26ebe5947907e58417232560402230-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-10-at-00-11-00-26e8863b16d270c9d617232594953568-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Provolone Defumado Puroembalagem 500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Provolone Defumado Puro\nembalagem 500g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1459,9 +1461,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-04-05-at-3-14-00-pm-1-a35fa6a513e8629d9d17169452822606-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/dsc0351-a8e1a7acdcc4edeb7817232542490811-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Provolone Puro embalagem aproximadamente 500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Provolone Puro\n\nembalagem aproximadamente 500g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1492,9 +1494,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/captura-de-tela-2024-08-09-212957-e2641af9ca952574be17232498115070-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/01f596f4-b4aa-417b-a387-94f339368ade-f8d6bdbd0ac6137c4517232532532091-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Provolone trufado com requeijão Peça com aproximadamente 500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Provolone trufado com requeijão\n\nPeça com aproximadamente 500g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1526,9 +1528,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-45-57-2-23a055fae9fdc7c4f017232600293253-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-45-57-c543fc7b440f56375617232600292248-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Provolone Recheado com salaminho peso aproximado de 500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Provolone Recheado com salaminho\n\npeso aproximado de 500g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1559,9 +1561,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2023-08-12-at-15-10-46-b86614ef2951fc332617232539873477-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2023-08-12-at-15-10-46-1-7eccf8e04a6ee671f417232539870171-1024-1024.webp"
       ],
-      "presentation": "550g",
-      "description": "Queijo Artesanal orgânico - Faz Bem Orgânico - meia peçaaproximadamente 550g A Faz O Bem Orgânicos nasceu do sonho de pessoas que amam a terra e possuem uma ...",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "550 g",
+      "description": "Queijo Artesanal orgânico - Faz Bem Orgânico - meia peça\naproximadamente 550g\n\nA Faz O Bem Orgânicos nasceu do sonho de pessoas que amam a terra e possuem uma ligação emocional com ela e que sonharam produzir algo familiar e em pequena escala, de forma sustentável e ligada aos seus valores e princípios.\n\nPara realizar este sonho, o engenheiro agrônomo, Vinícius Soares, deixou o emprego em uma multinacional do setor de laticínios e voltou para sua terra natal em Piumhi, Minas Gerais. E em 2019 começou a estruturar o projeto na pequena propriedade da família, que fica à beira do ribeirão Araras, afluente do Rio São Francisco.\n\nNa produção da comida dos animais não são utilizados adubos químicos, agrotóxicos e nem transgênicos e as vacas são tratadas com homeopatia, fitoterapia, vacinação e controle biológico.\n\nO queijo obteve o selo “Orgânico Brasil” e é o primeiro e único queijo Canastra orgânico certificado!\n\nO queijo é só uma consequência da nossa missão, do nosso propósito e do bem que fazemos todos os dias.\n\nNão almejamos fazer o melhor queijo do mundo, mas sim, o melhor queijo para o mundo!",
+      "producer": "Faz O Bem Orgânicos · Piumhi, MG",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1593,9 +1595,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2023-08-12-at-15-10-44-f458e9471eaef0304117232538315593-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2023-08-12-at-15-10-45-13ca3cceef59fc479d17232538310040-1024-1024.webp"
       ],
-      "presentation": "1kg",
-      "description": "Queijo Artesanal Premiado orgânico Faz Bem Orgânico - Peça aproximadamente 1kg A Faz O Bem Orgânicos nasceu do sonho de pessoas que amam a terra e possuem um...",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "1 kg",
+      "description": "Queijo Artesanal Premiado orgânico Faz Bem Orgânico - Peça\n\naproximadamente 1kg\n\nA Faz O Bem Orgânicos nasceu do sonho de pessoas que amam a terra e possuem uma ligação emocional com ela e que sonharam produzir algo familiar e em pequena escala, de forma sustentável e ligada aos seus valores e princípios.\n\nPara realizar este sonho, o engenheiro agrônomo, Vinícius Soares, deixou o emprego em uma multinacional do setor de laticínios e voltou para sua terra natal em Piumhi, Minas Gerais. E em 2019 começou a estruturar o projeto na pequena propriedade da família, que fica à beira do ribeirão Araras, afluente do Rio São Francisco.\n\nNa produção da comida dos animais não são utilizados adubos químicos, agrotóxicos e nem transgênicos e as vacas são tratadas com homeopatia, fitoterapia, vacinação e controle biológico.\n\nO queijo obteve o selo “Orgânico Brasil” e é o primeiro e único queijo Canastra orgânico certificado!\n\nO queijo é só uma consequência da nossa missão, do nosso propósito e do bem que fazemos todos os dias.\n\nNão almejamos fazer o melhor queijo do mundo, mas sim, o melhor queijo para o mundo!",
+      "producer": "Faz O Bem Orgânicos · Piumhi, MG",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1625,9 +1627,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/163967722161bb7d2592c05_75_75-eaa6d4706800875fa717169477436445-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-45-56-aec6dbda65907099e017232547734803-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Queijo Artesanal Romeu e JulietaQueijo + Goiabadaembalagem 500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Queijo Artesanal Romeu e Julieta\nQueijo + Goiabada\nembalagem 500g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1648,7 +1650,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "un",
-      "price": 45.0,
+      "price": 45,
       "price_formatted": "R$45,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/queijo-artesanal-trufado-com-goiabada/",
       "verifiedAt": "2026-11-03",
@@ -1659,8 +1661,8 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-45-54-2-084b9d09860c22a52817232557777625-1024-1024.webp"
       ],
       "presentation": "Unidade",
-      "description": "Queijo Artesanal Trufado com Goiabada",
-      "producer": "Produtor parceiro Canastra",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1690,9 +1692,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-05-28-at-22-37-25-2-a4f7289b2fc2e80e3017169468161639-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/sem-titulo-9e50ca3ea63098425b17232482260604-1024-1024.webp"
       ],
-      "presentation": "600g",
-      "description": "Queijo Canastra - Curado Meia peçaaproximadamente 600g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "600 g",
+      "description": "Queijo Canastra - Curado Meia peça\naproximadamente 600g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1721,9 +1723,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/cheese-3463368_1280-819e6b64f42abd836117169458560088-1024-1024.webp"
       ],
-      "presentation": "500g",
+      "presentation": "500 g",
       "description": "embalagem com aproximadamente 500g",
-      "producer": "Família Oliveira · São Roque de Minas",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1744,7 +1746,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "un",
-      "price": 25.0,
+      "price": 25,
       "price_formatted": "R$25,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/queijo-chips-provolone-desidratado-alho-170g/",
       "verifiedAt": "2026-11-03",
@@ -1753,9 +1755,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/fd2cc5da-9ee1-465d-b4bc-0bd1483bd667-90b2ff0be98b0c153b17232615375277-1024-1024.webp"
       ],
-      "presentation": "170g",
-      "description": "queijo chips provolone desidratado Alho 170g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "170 g",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1776,7 +1778,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "un",
-      "price": 25.0,
+      "price": 25,
       "price_formatted": "R$25,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/queijo-chips-provolone-desidratado-chimichurri-170g/",
       "verifiedAt": "2026-11-03",
@@ -1785,9 +1787,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/chips_de_provolone_tradicional_190g_155_1_20200810111206-650de850f86da53bdb17232615616665-1024-1024.webp"
       ],
-      "presentation": "170g",
-      "description": "queijo chips provolone desidratado Chimichurri 170g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "170 g",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1808,7 +1810,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "un",
-      "price": 25.0,
+      "price": 25,
       "price_formatted": "R$25,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/queijo-chips-provolone-desidratado-pimenta-170g/",
       "verifiedAt": "2026-11-03",
@@ -1817,9 +1819,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/chips_de_provolone_tradicional_190g_155_1_20200810111206-91f190de00d5dffbbd17232615910676-1024-1024.webp"
       ],
-      "presentation": "170g",
-      "description": "queijo chips provolone desidratado Pimenta 170g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "170 g",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1840,7 +1842,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "un",
-      "price": 25.0,
+      "price": 25,
       "price_formatted": "R$25,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/queijo-chips-provolone-desidratado-salsa-170g/",
       "verifiedAt": "2026-11-03",
@@ -1849,9 +1851,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/fd2cc5da-9ee1-465d-b4bc-0bd1483bd667-742ccf419a8460407117232617530881-1024-1024.webp"
       ],
-      "presentation": "170g",
-      "description": "queijo chips provolone desidratado Salsa 170g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "170 g",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1872,7 +1874,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "un",
-      "price": 25.0,
+      "price": 25,
       "price_formatted": "R$25,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/queijo-chips-provolone-desidratado-tradicional-170g/",
       "verifiedAt": "2026-11-03",
@@ -1882,9 +1884,9 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/fd2cc5da-9ee1-465d-b4bc-0bd1483bd667-bdec67a625b471fcf917169454668261-1024-1024.webp",
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/chips_de_provolone_tradicional_190g_155_1_20200810111206-e3d8ff54554b131c8617232512131790-1024-1024.webp"
       ],
-      "presentation": "170g",
-      "description": "queijo chips provolone desidratado tradicional 170g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "170 g",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1913,9 +1915,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/captura-de-tela-2024-10-30-220848-ffc402f32d9ee3b33117303369852289-1024-1024.webp"
       ],
-      "presentation": "500G",
-      "description": "QUEIJO PARMESÃO CURADO COM CAFÉ500G",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "QUEIJO PARMESÃO CURADO COM CAFÉ\n500G",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1935,7 +1937,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "kg",
-      "price": 35.0,
+      "price": 35,
       "price_formatted": "R$ 0,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/queijo-parmesao-de-panela1/",
       "verifiedAt": "2026-11-03",
@@ -1944,9 +1946,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-10-30-at-21-26-07-e07c459d5796d89f1817303344808514-1024-1024.webp"
       ],
-      "presentation": "1KG",
-      "description": "QUEIJO PARMESÃO DE PANELA PEÇA DE APROXIMADAMENTE 1KG",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "1 kg",
+      "description": "QUEIJO PARMESÃO DE PANELA\n\nPEÇA DE APROXIMADAMENTE 1KG",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1976,9 +1978,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/dsc0347-9f7af69724a57e379e17303336251203-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "QUEIJO PARMESÃO DEFUMADO 500g Por encomenda",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "QUEIJO PARMESÃO DEFUMADO\n500g\n\nPor encomenda",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -1998,7 +2000,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "un",
-      "price": 45.0,
+      "price": 45,
       "price_formatted": "R$45,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/queijo-trufado-com-avela-artesanal/",
       "verifiedAt": "2026-11-03",
@@ -2007,9 +2009,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-45-49-80522ebb2cc253129d17232564339084-1024-1024.webp"
       ],
-      "presentation": "400g",
-      "description": "Queijo trufado com Avelã Artesanalembalagem 400g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "400 g",
+      "description": "Queijo trufado com Avelã Artesanal\nembalagem 400g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -2030,7 +2032,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "pote",
-      "price": 45.0,
+      "price": 45,
       "price_formatted": "R$45,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/queijo-trufado-com-doce-de-leite-artesanal/",
       "verifiedAt": "2026-11-03",
@@ -2039,9 +2041,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-45-51-2-d309e49a9bd65fdf1317232563577055-1024-1024.webp"
       ],
-      "presentation": "400g",
-      "description": "Queijo trufado com Doce de Leite ArtesanalSerra da Canastra embalagem 400g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "400 g",
+      "description": "Queijo trufado com Doce de Leite Artesanal\nSerra da Canastra\n\nembalagem 400g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -2070,9 +2072,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/queijo-trufado-com-requeijao-e-azeitona-21-fe81ff944de26157dd16227121038393-480-0-06b4662e80c8cbfaf717303349902032-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Queijo Trufado com Requeijão e Azeitona500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Queijo Trufado com Requeijão e Azeitona\n500g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -2101,9 +2103,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/d763645f-a405-42be-aee4-f5c308fddff01-7da87023e0e856809516733570810747-240-0-9a20c14e48dd4a93c017303350463082-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Queijo Trufado Com Requeijão Mineiro e Bacon500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Queijo Trufado Com Requeijão Mineiro e Bacon\n500g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -2132,9 +2134,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/img_4595-d60ee2b5fb87610e9117009188889450-240-0-990199c922b0bad03e17303347614346-1024-1024.webp"
       ],
-      "presentation": "500G",
-      "description": "Queijo Trufado Com Requeijão Mineiro e Bacon e Azeitona500G",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Queijo Trufado Com Requeijão Mineiro e Bacon e Azeitona\n500G",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -2154,7 +2156,7 @@
         "Queijos e Iguarias"
       ],
       "unit": "un",
-      "price": 45.0,
+      "price": 45,
       "price_formatted": "R$45,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/queijo-trufado-com-tomate-seco/",
       "verifiedAt": "2026-11-03",
@@ -2163,9 +2165,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-10-at-00-28-34-0de0c969d97e8a36fd17232605714264-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Queijo trufado com tomate seco500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Queijo trufado com tomate seco\n500g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -2194,9 +2196,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/queijo-trufado-queijo-trufado-de-tomate-seco-bom-da-fazenda-p-1578073294949-9750a711422442ab4817303348085560-1024-1024.webp"
       ],
-      "presentation": "500g",
-      "description": "Queijo Trufado Com Tomate Seco 500g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "500 g",
+      "description": "Queijo Trufado Com Tomate Seco\n\n500g",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -2216,7 +2218,7 @@
         "Carnes e Defumados"
       ],
       "unit": "un",
-      "price": 25.0,
+      "price": 25,
       "price_formatted": "R$25,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/salaminho-defumado/",
       "verifiedAt": "2026-11-03",
@@ -2227,8 +2229,8 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-42-37-2-6cda5cafb31638ec9e17232548186551-1024-1024.webp"
       ],
       "presentation": "Unidade",
-      "description": "Compre online Salaminho Defumado por R$25,00.",
-      "producer": "Produtor parceiro Canastra",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -2258,8 +2260,8 @@
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-09-at-21-45-58-634617ee055b95cfdc17232603774777-1024-1024.webp"
       ],
       "presentation": "Unidade",
-      "description": "Trança ao Vinho",
-      "producer": "Produtor parceiro Canastra",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -2279,7 +2281,7 @@
         "Muçarela"
       ],
       "unit": "un",
-      "price": 39.0,
+      "price": 39,
       "price_formatted": "R$39,00",
       "sourceUrl": "https://encantosdaserra.lojavirtualnuvem.com.br/produtos/tranca-temperada-550g/",
       "verifiedAt": "2026-11-03",
@@ -2288,9 +2290,9 @@
       "images": [
         "https://dcdn-us.mitiendanube.com/stores/004/696/843/products/whatsapp-image-2024-08-10-at-00-23-23-4451af7b7b2c73f73917232602209219-1024-1024.webp"
       ],
-      "presentation": "550g",
-      "description": "Trança Temperada 550g",
-      "producer": "Produtor parceiro Canastra",
+      "presentation": "550 g",
+      "description": "",
+      "producer": "Não informado no site",
       "perishable": true,
       "categorySource": "Loja Oficial Nuvemshop",
       "packing": "Instrução operacional: embalagem protegida; manter em temperatura adequada.",
@@ -2303,28 +2305,65 @@
   ],
   "producers": [
     {
-      "name": "Família Oliveira",
-      "city": "São Roque de Minas, MG · Serra da Canastra",
-      "productId": "p1",
-      "note": "Queijaria artesanal associada à produção do queijo Canastra e provolone recheado."
-    },
-    {
       "name": "Vale da Canastra",
       "city": "Piumhi, MG · região da Canastra",
-      "productId": "p3",
-      "note": "Alambique tradicional de cachaças Ouro, Prata e licores artesanais da Canastra."
+      "evidence": "descricao",
+      "productIds": [
+        "p3",
+        "p21",
+        "p19",
+        "p20"
+      ],
+      "note": "Cachaças Ouro, Prata, Imperial e Magnate com a marca no nome. A página da Cachaça Ouro indicava Piumhi, 39% de teor alcoólico e validade indeterminada."
+    },
+    {
+      "name": "Engenho da Canastra",
+      "city": "São Roque de Minas, MG",
+      "evidence": "descricao",
+      "productIds": [
+        "p18"
+      ],
+      "note": "A descrição da cachaça informa “Produzida em: São Roque de Minas”, teor alcoólico de 40% e validade indeterminada."
     },
     {
       "name": "Canastra Rosquinhas e Casadinhos",
       "city": "Piumhi, MG · região da Canastra",
-      "productId": "p4",
-      "note": "Produção indicada na descrição dos biscoitos de nata e casadinhos recheados."
+      "evidence": "descricao",
+      "productIds": [
+        "p4",
+        "p14",
+        "p15"
+      ],
+      "note": "Produção indicada nas descrições dos biscoitos de nata recheados (goiabada, doce de leite e meio a meio)."
     },
     {
-      "name": "Laticínio Vimilk",
-      "city": "Perdões, MG · Estrada Real",
-      "productId": "p8",
-      "note": "Linha especial de queijos zero lactose e minas padrão tradicional."
+      "name": "Faz O Bem Orgânicos",
+      "city": "Piumhi, MG · região da Canastra",
+      "evidence": "descricao",
+      "productIds": [
+        "p46",
+        "p47"
+      ],
+      "certification": "Selo “Orgânico Brasil” citado na descrição",
+      "note": "Queijo Canastra orgânico de pequena propriedade familiar, segundo a descrição publicada."
+    },
+    {
+      "name": "Vimilk",
+      "city": "Cidade não informada no site",
+      "evidence": "nome",
+      "productIds": [
+        "p8"
+      ],
+      "note": "Marca citada no nome do queijo minas padrão sem lactose. A loja não descreve a produção."
+    },
+    {
+      "name": "Família Oliveira",
+      "city": "Exemplo fictício da simulação",
+      "evidence": "ficticio",
+      "productIds": [
+        "p1"
+      ],
+      "note": "Produtor inventado para demonstrar o perfil Produtor Canastra. Não consta no site e não representa fornecedor real da empresa."
     }
   ]
 };
