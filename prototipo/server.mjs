@@ -397,26 +397,48 @@ export const server = http.createServer(async (req, res) => {
 
     if (pathname === '/api/orders' && req.method === 'POST') {
       const payload = await readJsonBody(req);
-      if (!payload.customerId || !payload.items || !payload.items.length) {
+      if (!payload.customerId || !Array.isArray(payload.items) || !payload.items.length) {
         return sendError(res, 400, 'Informe customerId e ao menos um item no pedido.');
       }
-      const newId = 'ES-' + (1050 + state.orders.length);
+      if (!state.customers.some(c => c.id === payload.customerId)) {
+        return sendError(res, 400, `Cliente '${payload.customerId}' não encontrado.`);
+      }
+      const items = [];
+      for (const item of payload.items) {
+        const product = state.products.find(p => p.id === item.productId);
+        const qty = Number(item.qty);
+        if (!product) return sendError(res, 400, `Produto '${item.productId}' não encontrado.`);
+        if (!Number.isInteger(qty) || qty < 1 || qty > 9999) return sendError(res, 400, 'Informe quantidades inteiras entre 1 e 9999.');
+        items.push({ productId: product.id, qty, price: product.price });
+      }
+      const kind = payload.kind === 'personalizado' ? 'personalizado' : 'padrao';
+      const payment = ['pix', 'cartao', 'fiado'].includes(payload.payment) ? payload.payment : 'pix';
+      if (payment === 'fiado' && (!payload.due || ERP.days(payload.due) < 0)) {
+        return sendError(res, 400, 'Venda a prazo exige vencimento válido (due).');
+      }
+      // Mesmo formato dos pedidos criados pelo formulário do protótipo
+      const lastNumber = Math.max(1048, ...state.orders.map(o => Number(String(o.id).split('-')[1]) || 0));
+      const newId = 'ES-' + (lastNumber + 1);
+      const channel = payload.channel || payload.origin || 'WhatsApp';
       const newOrder = {
         id: newId,
         customerId: payload.customerId,
-        origin: payload.origin || 'WhatsApp',
-        kind: payload.kind || 'padrao',
-        status: 'analise',
-        payment: payload.payment || 'pix',
-        due: payload.due || null,
-        items: payload.items,
+        channel,
+        kind,
+        status: 'novo',
+        items,
+        date: ERP.TODAY,
+        delivery: payload.delivery || null,
+        payment,
+        due: payment === 'fiado' ? payload.due : null,
         notes: payload.notes || '',
-        createdAt: ERP.TODAY
+        custom: kind === 'personalizado' ? String(payload.custom || '') : '',
+        approved: kind !== 'personalizado'
       };
       state.orders.unshift(newOrder);
       state.activity.unshift({
         title: `Pedido ${newId} criado via API`,
-        detail: `Cliente: ${newOrder.customerId} · Canal: ${newOrder.origin}`,
+        detail: `Cliente: ${newOrder.customerId} · Canal: ${channel}`,
         date: ERP.TODAY
       });
       return sendJson(res, 201, newOrder);
@@ -562,10 +584,11 @@ export const server = http.createServer(async (req, res) => {
       const payload = await readJsonBody(req);
       if (!payload.name) return sendError(res, 400, 'Nome do cliente é obrigatório.');
       const newCustomer = {
-        id: 'c' + (state.customers.length + 1),
+        id: 'c-' + Date.now(),
         name: payload.name,
-        type: payload.type || 'Varejo',
-        city: payload.city || 'Belo Horizonte',
+        type: payload.type === 'B2B' ? 'B2B' : 'B2C',
+        city: payload.city || '',
+        contact: payload.contact || '',
         channel: payload.channel || 'WhatsApp',
         creditLimit: Number(payload.creditLimit) || 0,
         fiadoAllowed: Boolean(payload.fiadoAllowed)

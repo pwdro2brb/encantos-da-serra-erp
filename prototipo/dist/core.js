@@ -50,7 +50,7 @@
         'Acompanhamento do cliente até a entrega satisfatória'
       ],
       permissoes:[
-        'Criação, edição e avanço de pedidos no quadro até a etapa de separação',
+        'Criação de pedidos e avanço no quadro até o envio para separação',
         'Aprovação formal de orçamento para pedidos personalizados',
         'Cadastro e atualização de clientes no módulo de relacionamento',
         'Consulta ao catálogo oficial com preços de venda ao consumidor'
@@ -81,7 +81,8 @@
         'Acesso completo ao inventário de lotes e movimentações de estoque',
         'Registro de entrada de novos lotes e conferência de peso de queijos',
         'Registro de perdas justificadas por avaria, transporte ou expiração',
-        'Visualização das guias de separação técnica e embalagem dos pedidos'
+        'Visualização das guias de separação técnica e embalagem dos pedidos',
+        'Avanço da separação para Pronto e confirmação da entrega com baixa final'
       ],
       restricoes:[
         'PROIBIDO acesso ao módulo financeiro, faturamento global e contas a receber',
@@ -179,7 +180,7 @@
       type:'supplier',
       producerIndex:0,
       producerName:'Família Oliveira',
-      associatedProductIds:['p1'], // Queijo Minas Artesanal Canastra
+      associatedProductIds:['p1'], // Produto atribuído ao produtor fictício nesta simulação
       initials:'FO',
       avatarBg:'#346e4b',
       avatarColor:'#fbf9f4',
@@ -215,6 +216,41 @@
     return prof.allowedRoutes.includes(routeName);
   }
 
+  /* Ações operacionais liberadas por perfil. Mantém o quadro, o estoque e o financeiro coerentes com a matriz RBAC. */
+  const ACTIONS={
+    'pedido.criar':{label:'Criar pedidos e compartilhar o formulário',profiles:['admin','atendimento']},
+    'pedido.avancar.novo':{label:'Iniciar análise de pedidos novos',profiles:['admin','atendimento']},
+    'pedido.avancar.analise':{label:'Enviar pedidos para separação (reserva FEFO)',profiles:['admin','atendimento']},
+    'pedido.avancar.separacao':{label:'Marcar separação como pronta',profiles:['admin','estoque']},
+    'pedido.concluir':{label:'Confirmar entrega e dar baixa final',profiles:['admin','estoque']},
+    'pedido.aprovar':{label:'Registrar aprovação de orçamento personalizado',profiles:['admin','atendimento']},
+    'pedido.cancelar':{label:'Cancelar pedidos antes da conclusão',profiles:['admin','atendimento']},
+    'pedido.recompra':{label:'Solicitar recompra de pedido concluído',profiles:['admin','atendimento','cliente_b2b']},
+    'estoque.entrada':{label:'Receber novos lotes',profiles:['admin','estoque']},
+    'estoque.perda':{label:'Registrar perdas justificadas',profiles:['admin','estoque']},
+    'financeiro.receber':{label:'Registrar recebimentos e quitações',profiles:['admin','financeiro']},
+    'cliente.cadastrar':{label:'Cadastrar clientes',profiles:['admin','atendimento']}
+  };
+
+  function can(idOrProf, action){
+    const prof=getProfile(idOrProf);
+    return Boolean(ACTIONS[action]?.profiles.includes(prof.id));
+  }
+
+  function actionsForProfile(idOrProf){
+    const prof=getProfile(idOrProf);
+    return Object.entries(ACTIONS).filter(([,a])=>a.profiles.includes(prof.id)).map(([id,a])=>({id,label:a.label}));
+  }
+
+  function advanceAction(status){
+    return status==='pronto'?'pedido.concluir':'pedido.avancar.'+status;
+  }
+
+  /* Produtos estocados na simulação com saldo liberado abaixo do mínimo. Produtos sem lote não entram na conta. */
+  function lowStock(state){
+    return state.products.filter(p=>state.lots.some(l=>l.productId===p.id)&&stock(state,p.id,true)<(p.minimum||0));
+  }
+
   function filterLotsForProfile(state, idOrProf){
     const prof=getProfile(idOrProf);
     if(prof.type==='supplier'&&prof.associatedProductIds?.length){
@@ -231,8 +267,8 @@
     if(prof.type==='client'&&prof.customerId){
       return state.receivables.filter(r=>r.customerId===prof.customerId);
     }
-    if(prof.type==='supplier'||prof.id==='estoque'||prof.id==='atendimento'){
-      return []; // Produtor e equipe operacional não têm acesso ao financeiro geral do empório
+    if(prof.type==='supplier'||['estoque','atendimento','compras'].includes(prof.id)){
+      return []; // Produtor, operação e compras não têm acesso às contas a receber do empório
     }
     return state.receivables;
   }
@@ -273,11 +309,11 @@
       products:clone(products),
       customers:clone(customers),
       lots:[
-        {id:'l1',productId:'p1',code:'QMC-1026',qty:8,reserved:0,expiry:'2026-11-08',received:'2026-10-25',location:'Câmara A · 01',cost:29},
-        {id:'l2',productId:'p1',code:'QMC-1101',qty:26,reserved:0,expiry:'2026-11-24',received:'2026-11-01',location:'Câmara A · 02',cost:29},
-        {id:'l3',productId:'p2',code:'DDL-1028',qty:42,reserved:0,expiry:'2026-12-28',received:'2026-10-28',location:'Prateleira B · 01',cost:18},
-        {id:'l4',productId:'p3',code:'CAC-0901',qty:19,reserved:0,expiry:null,received:'2026-09-01',location:'Prateleira C · 02',cost:38},
-        {id:'l5',productId:'p4',code:'GJB-1020',qty:9,reserved:0,expiry:'2026-11-16',received:'2026-10-20',location:'Prateleira B · 03',cost:15},
+        {id:'l1',productId:'p1',code:'QMC-1026',qty:8,reserved:0,expiry:'2026-11-08',received:'2026-10-25',location:'Câmara A · 01',cost:29,supplier:'Família Oliveira (fictício)'},
+        {id:'l2',productId:'p1',code:'QMC-1101',qty:26,reserved:8,expiry:'2026-11-24',received:'2026-11-01',location:'Câmara A · 02',cost:29,supplier:'Família Oliveira (fictício)'},
+        {id:'l3',productId:'p2',code:'DDL-1028',qty:42,reserved:2,expiry:'2026-12-28',received:'2026-10-28',location:'Prateleira B · 01',cost:18},
+        {id:'l4',productId:'p3',code:'CAC-0901',qty:19,reserved:2,expiry:null,received:'2026-09-01',location:'Prateleira C · 02',cost:38},
+        {id:'l5',productId:'p4',code:'GJB-1020',qty:9,reserved:2,expiry:'2026-11-16',received:'2026-10-20',location:'Prateleira B · 03',cost:15},
         {id:'l6',productId:'p5',code:'SAL-1029',qty:17,reserved:0,expiry:'2026-11-27',received:'2026-10-29',location:'Câmara A · 03',cost:25}
       ],
       orders:[
@@ -367,6 +403,17 @@
     return s;
   }
 
+  /* Recalcula o saldo reservado de cada lote a partir das reservas dos pedidos em aberto. */
+  function syncReservations(state){
+    const s=clone(state), totals={};
+    for(const o of s.orders||[]){
+      if(['concluido','cancelado'].includes(o.status)) continue;
+      for(const r of o.reservations||[]) totals[r.lotId]=(totals[r.lotId]||0)+r.qty;
+    }
+    for(const l of s.lots||[]) l.reserved=totals[l.id]||0;
+    return s;
+  }
+
   function releaseReservation(state,id){
     const s=clone(state),o=s.orders.find(o=>o.id===id);
     if(!o||!o.reservations||!o.reservations.length) return s;
@@ -386,12 +433,14 @@
     if(o.kind==='personalizado'&&!o.approved) throw Error('Aprove o orçamento do pedido personalizado primeiro.');
     if(o.payment==='fiado'&&(!o.due||days(o.due)<0)) throw Error('Informe um vencimento válido para a venda a prazo.');
     
-    const allocations=(o.reservations&&o.reservations.length)?o.reservations:plan(s,o);
+    const fromReservation=Boolean(o.reservations&&o.reservations.length);
+    const allocations=fromReservation?o.reservations:plan(s,o);
     allocations.forEach(a=>{
       const l=s.lots.find(l=>l.id===a.lotId);
       if(l){
         l.qty-=a.qty;
-        if(l.reserved) l.reserved=Math.max(0,l.reserved-a.qty);
+        // Só devolve o saldo reservado quando a baixa consome a reserva deste pedido
+        if(fromReservation) l.reserved=Math.max(0,(l.reserved||0)-a.qty);
       }
       s.movements.push({id:'m'+(s.movements.length+1),type:'venda',orderId:id,...a,date:TODAY});
     });
@@ -451,6 +500,7 @@
     availableStock,
     plan,
     reserve,
+    syncReservations,
     releaseReservation,
     complete,
     receive,
@@ -458,6 +508,11 @@
     applyOfficialCatalog,
     getProfile,
     canAccessRoute,
+    ACTIONS,
+    can,
+    actionsForProfile,
+    advanceAction,
+    lowStock,
     filterLotsForProfile,
     filterReceivablesForProfile,
     filterOrdersForProfile
