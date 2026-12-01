@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Protótipo acadêmico do ERP Encantos da Serra: pedidos, catálogo, clientes, estoque e contas a receber.",
-  "homepage": "https://encantos-da-serra-erp-demo.sureporcupine.chatgpt.site",
+  "homepage": "https://pwdro2brb.github.io/encantos-da-serra-erp/",
   "scripts": {
     "start": "node prototipo/server.mjs",
     "test": "node --test prototipo/core.test.cjs prototipo/api.test.cjs",

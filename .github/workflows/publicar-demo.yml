@@ -1,0 +1,52 @@
+# Publica a demonstração no GitHub Pages a cada atualização da main.
+# Antes de publicar, roda as mesmas verificações do README (npm run check e npm test).
+# Configuração única no GitHub: Settings > Pages > Build and deployment > Source: GitHub Actions.
+name: Publicar demonstração
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verificar:
+    name: Verificar protótipo
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sintaxe dos scripts
+        run: npm run check
+      - name: Testes das regras e da API
+        run: npm test
+
+  publicar:
+    name: Publicar no GitHub Pages
+    needs: verificar
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: prototipo/dist
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v4

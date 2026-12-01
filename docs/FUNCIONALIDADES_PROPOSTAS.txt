@@ -44,6 +44,6 @@ O protótipo simula sete perfis: administrador, atendimento e comercial, almoxar
 
 Acesso e limites da demonstração
 
-O protótipo pode ser acessado pelo navegador em outro computador, sem baixar o projeto, pelo endereço https://encantos-da-serra-erp-demo.sureporcupine.chatgpt.site. O acesso público foi liberado para apresentação em 04/11/2026.
+O protótipo pode ser acessado pelo navegador em outro computador, sem baixar o projeto, pelo endereço https://pwdro2brb.github.io/encantos-da-serra-erp/. O acesso público foi liberado para apresentação em 04/11/2026. A versão publicada é atualizada automaticamente a cada atualização da branch principal do repositório.
 
 A versão atual serve para validar os fluxos, a organização das telas e as prioridades de desenvolvimento. Clientes, pedidos, lotes, custos, saldos e recebimentos são simulados e ficam armazenados apenas no navegador utilizado. As alterações feitas em um computador não aparecem automaticamente em outro. Não há envio de mensagens, compra real, processamento de pagamentos, autenticação por perfil ou conexão com banco de dados. A implementação desses recursos, das regras reais de atacado, das compras completas e dos relatórios gerenciais constitui a próxima etapa do projeto.

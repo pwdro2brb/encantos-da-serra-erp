@@ -1457,7 +1457,7 @@ let apiServer='desconhecido';
 
 function apiStatusText(){
   if(apiServer==='online') return `${icon('check')}<span>Servidor local conectado${apiBase()?' em '+esc(apiBase()):''}. As respostas vêm do estado em memória do servidor, separado dos dados deste navegador.</span>`;
-  if(apiServer==='offline') return `${icon('alert')}<span>Servidor local indisponível. Execute <code>npm start</code> e abra <code>http://127.0.0.1:4173</code> para testar as rotas.</span>`;
+  if(apiServer==='offline') return `${icon('alert')}<span>Servidor local indisponível. Na versão publicada, as rotas não ficam ativas: execute <code>npm start</code> e abra <code>http://127.0.0.1:4173</code> para testar as rotas e as exportações.</span>`;
   return `${icon('clock')}<span>Verificando o servidor local…</span>`;
 }
 
@@ -1465,6 +1465,9 @@ function setApiServer(status){
   apiServer=status;
   const el=$('#api-status');
   if(el){ el.className='api-status '+status; el.innerHTML=apiStatusText(); }
+  // Exportações dependem do servidor local; em hospedagem estática elas ficam ocultas
+  const exports=$('#api-export');
+  if(exports) exports.hidden=status!=='online';
 }
 
 async function checkApiServer(){
@@ -1491,8 +1494,10 @@ function apiConsolePage(){
     'INTEGRAÇÃO & SERVIÇOS RESTFUL',
     'Console & rotas da API',
     'Execute chamadas aos endpoints do servidor local do protótipo.',
-    `<a class="btn" href="${apiBase()}/api/export/json" download="encantos_export.json">${icon('box')} Baixar JSON</a>
-     <a class="btn" href="${apiBase()}/api/export/csv" download="encantos_produtos.csv">${icon('receipt')} Baixar CSV</a>`
+    `<span class="actions" id="api-export" ${apiServer==='online'?'':'hidden'}>
+       <a class="btn" href="${apiBase()}/api/export/json" download="encantos_export.json">${icon('box')} Baixar JSON</a>
+       <a class="btn" href="${apiBase()}/api/export/csv" download="encantos_produtos.csv">${icon('receipt')} Baixar CSV</a>
+     </span>`
   )+`
   <div class="api-status ${apiServer}" id="api-status" role="status">${apiStatusText()}</div>
   <div class="api-console-layout">
