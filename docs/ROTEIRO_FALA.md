@@ -1,18 +1,17 @@
-# Roteiro de fala - apresentação de 8 minutos
+# Roteiro de fala - apresentação de 10 minutos
 
 Público: a professora e a Encantos da Serra. Apresentadores: A, B e C (troque pelos nomes).
 
 ## A ideia central
 
-O site tem muita coisa, e em 8 minutos não dá para mostrar tudo. Então **a demonstração conta uma única história: a vida de um pedido**, do contato do cliente até o pagamento. Tudo que não faz parte dessa história fica de fora da apresentação e entra só se perguntarem.
+Os **slides explicam o problema e a solução**, e o **site prova que funciona**. Os slides 3 a 7 apresentam cada parte do sistema em uma frase de problema e uma de solução, sem detalhes de tela, porque os detalhes aparecem ao vivo na demonstração. A demonstração conta uma única história: **a vida de um pedido**, do contato do cliente até o pagamento. O que não faz parte dessa história entra só se perguntarem.
 
 | Tempo | Bloco | Quem |
 | --- | --- | --- |
-| 0:00 - 1:30 | Slides 1, 2 e 8: problema, proposta e base de dados | A |
-| 1:30 - 6:00 | Site: a história de um pedido, em 5 cliques | B opera e fala |
-| 6:00 - 8:00 | Slides 9 e 10: o que validar e perguntas | C |
-
-Os slides 3 a 7 (painel, quadro, personalizados, lotes e fiado) **não são falados**: o site mostra tudo isso ao vivo. Passe por eles em 2 segundos ou oculte-os no PowerPoint.
+| 0:00 - 1:15 | Slides 1 e 2: quem somos, o problema e a proposta | A |
+| 1:15 - 3:30 | Slides 3 a 8: as partes do sistema e a base de dados | B (3 a 5) e C (6 a 8) |
+| 3:30 - 8:00 | Site: a história de um pedido, em 5 cliques | B opera e fala |
+| 8:00 - 10:00 | Slides 9 e 10: o que validar e perguntas | C |
 
 ---
 
@@ -23,27 +22,59 @@ Os slides 3 a 7 (painel, quadro, personalizados, lotes e fiado) **não são fala
 - [ ] Deixar já aberta, numa segunda aba, a tela **Estoque**, para não perder tempo navegando.
 - [ ] Zoom do navegador em 110% a 125%.
 - [ ] Plano B sem internet: `INICIAR.html` do kit offline.
-- [ ] Ensaiar a demonstração com cronômetro pelo menos 2 vezes. Ela tem 4 min 30 s.
+- [ ] Ensaiar com cronômetro pelo menos 2 vezes. Os slides levam 3 min 30 s e a demonstração 4 min 30 s.
 
 ---
 
-## 0:00 - 1:30 | Abertura (A)
+## 0:00 - 1:15 | Abertura (A)
 
-**Slide 1 - Capa**
+**Slide 1 - Capa (30 s)**
 
-> "Boa tarde. Somos o Grupo G4 e vamos apresentar um protótipo de gestão de pedidos para a Encantos da Serra. É um protótipo de validação: queremos confirmar com vocês se o fluxo bate com a rotina da loja antes de construir o sistema definitivo."
+> "Boa tarde, professora. Boa tarde, [nome da responsável da Encantos da Serra]. Somos o Grupo G4. Nos últimos meses estudamos a rotina da Encantos da Serra, que vende produtos artesanais. A partir disso, construímos um protótipo de sistema de gestão de pedidos. É um protótipo de validação: o objetivo de hoje é confirmar com vocês se ele corresponde à rotina da loja antes de construir o sistema definitivo."
 
-**Slide 2 - O caminho do pedido**
+**Slide 2 - O caminho do pedido (45 s)**
 
-> "Hoje o pedido nasce numa conversa de WhatsApp ou Instagram, e a informação fica espalhada. A nossa proposta mantém a conversa como porta de entrada, mas a equipe envia um link de formulário. O pedido vira um ticket organizado, que a equipe acompanha até a entrega e o pagamento."
+> "Hoje o pedido nasce numa conversa de WhatsApp ou Instagram. Produto, quantidade, data, forma de pagamento e quem ficou devendo ficam espalhados entre mensagens, anotações e a memória da equipe. Isso gera retrabalho e risco de esquecer algo."
 
-**Slide 8 - Base de dados** (pule os slides 3 a 7)
-
-> "Por trás disso, modelamos uma base com 29 tabelas, documentada no dicionário de dados e no diagrama. Agora vamos mostrar isso funcionando."
+> "A nossa proposta não muda o jeito como o cliente chega: a conversa continua sendo a porta de entrada. A diferença é que a atendente envia um link de formulário. O cliente preenche, e isso vira um ticket. A partir daí o pedido segue em uma central: a equipe confere, separa, entrega e registra o pagamento, tudo no mesmo lugar."
 
 ---
 
-## 1:30 - 6:00 | Demonstração: a vida de um pedido (B)
+## 1:15 - 3:30 | As partes do sistema
+
+Em cada slide, fale o problema numa frase e a solução noutra. Não descreva telas: elas aparecem na demonstração.
+
+**Slide 3 - A operação em uma visão (B, 20 s)**
+
+> "Primeiro, o painel. Em vez de procurar em várias conversas, a equipe abre o sistema e vê o que pede atenção: pedidos em andamento, valores a receber e produtos perto do vencimento."
+
+**Slide 4 - Cada pedido tem uma etapa (B, 20 s)**
+
+> "Cada pedido passa por etapas: novo, em análise, separação, pronto e concluído. Assim qualquer pessoa da equipe sabe em que ponto está o pedido, sem precisar perguntar para quem atendeu."
+
+**Slide 5 - Personalizados (B, 25 s)**
+
+> "As cestas e kits personalizados têm um cuidado a mais: o cliente descreve o que quer, a equipe faz o orçamento, e o pedido só avança depois que o orçamento é aprovado. Isso evita montar uma cesta que o cliente ainda não confirmou."
+
+**Slide 6 - Lotes e validade (C, 25 s)**
+
+> "Como a loja trabalha com produtos artesanais, a validade é crítica. O sistema registra cada lote com origem e validade e sempre sugere usar primeiro o que vence antes. Com até 15 dias o lote entra em atenção, e com até 7 dias ele é bloqueado para venda online."
+
+**Slide 7 - Fiado (C, 25 s)**
+
+> "Alguns clientes compram a prazo, o chamado fiado, e é fácil perder o controle de quem deve e até quando. No sistema, a venda a prazo vira uma conta com data de vencimento. Neste exemplo, uma venda de R$ 276,00 recebe um pagamento de R$ 100,00 e fica com saldo de R$ 176,00."
+
+**Slide 8 - Base de dados (C, 30 s)**
+
+> "Por trás de tudo isso, modelamos uma base de dados com 29 tabelas, organizadas em atendimento, estoque e compras, e financeiro, com relações e colunas documentadas no dicionário de dados e no diagrama."
+
+*Para a professora:* "O modelo foi validado separadamente. O protótipo guarda os dados no próprio navegador, para que a loja teste sem instalar nada. Conectar ao banco é a próxima etapa."
+
+> "Agora vamos mostrar tudo isso funcionando no site."
+
+---
+
+## 3:30 - 8:00 | Demonstração: a vida de um pedido (B)
 
 ### Clique 1 - Painel (20 s)
 
@@ -87,7 +118,7 @@ Ação: em **Financeiro**, abrir a conta da Pousada Ipê e registrar **R$ 100,00
 
 ---
 
-## 6:00 - 8:00 | Fechamento (C)
+## 8:00 - 10:00 | Fechamento (C)
 
 **Slide 9 - O que já podemos validar** (30 s)
 
